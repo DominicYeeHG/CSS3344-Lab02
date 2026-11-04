@@ -59,6 +59,7 @@ flutter:
   assets:
     - assets/images/avatar.jpeg
     - assets/images/location.jpeg
+    - assets/images/rajang_river.jpg
 
   # To add assets to your application, add an assets section, like this:
   # assets:
